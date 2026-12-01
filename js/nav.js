@@ -10,7 +10,7 @@ const TABS = [
   { href: 'kantor.html', label: 'Kantor krypto' },
 ];
 
-const FLAME_TARGET = { href: 'naxer_calculator.html', label: 'NAXER' };
+const FLAME_TARGET = { href: 'https://stronastrona.github.io/naxer/', label: 'NAXER' };
 
 const ARROW_LEFT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>';
 const ARROW_RIGHT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
