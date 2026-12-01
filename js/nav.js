@@ -3,6 +3,8 @@
 // Karty jeszcze nie istnieja: dopisz je do TABS, a FLAME_TARGET ustaw na adres
 // docelowej strony. Strzalka bez celu jest wygaszona i ma podpis "Wkrótce".
 
+import "./fire.js";
+
 const TABS = [
   { href: 'dashboard.html', label: 'Panel wspólnika' },
   { href: 'kantor.html', label: 'Kantor krypto' },
