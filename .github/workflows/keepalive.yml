@@ -9,9 +9,9 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - name: Ping Supabase
         run: |
-          curl -fsS "https://tmlaeinytlxyaavalmle.supabase.co/rest/v1/profiles?select=id&limit=1" \
-            -H "apikey: eyJhbGci••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••" \
-            -H "Authorization: Bearer eyJhbGci••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••"
-          
+          URL=$(grep -o "https://[a-z0-9]*\.supabase\.co" js/supabaseClient.js | head -1)
+          KEY=$(grep -o "eyJ[A-Za-z0-9._-]*" js/supabaseClient.js | head -1)
+          curl -fsS "$URL/rest/v1/profiles?select=id&limit=1" -H "apikey: $KEY" -H "Authorization: Bearer $KEY"
